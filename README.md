@@ -8,13 +8,13 @@
 
 显示格式为 `IP:443#运营商-区域-速度MB/s-延迟ms`
 
-### 移动优选订阅地址：
+### 移动（家宽）优选订阅地址：
 ```
 https://raw.githubusercontent.com/kaige325/zj-cf-bestip/main/cmcc.txt
 ```
 **说明：定时时间为每天 00:30、07:30、12:30、17:30、20:30 测速并更新**
 
-### 电信优选订阅地址：
+### 电信（专线）优选订阅地址：
 ```
 https://raw.githubusercontent.com/kaige325/zj-cf-bestip/main/ctcc.txt
 ```
